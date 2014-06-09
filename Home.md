@@ -7,7 +7,7 @@
 - [x] 1.6. ガイドラインの観点別マッピング
 - [x] 1.7. 更新履歴
 - [x] 2. TERASOLUNA Global Frameworkのアーキテクチャ概要
-- [ ] 2.1. TERASOLUNA Global Frameworkのスタック
+- [x] 2.1. TERASOLUNA Global Frameworkのスタック
 - [ ] 2.2. Spring MVCアーキテクチャ概要
 - [ ] 2.3. はじめてのSpring MVCアプリケーション
 - [ ] 2.4. アプリケーションのレイヤ化
