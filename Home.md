@@ -8,7 +8,7 @@
 - [x] 1.7. 更新履歴
 - [x] 2. TERASOLUNA Global Frameworkのアーキテクチャ概要
 - [x] 2.1. TERASOLUNA Global Frameworkのスタック
-- [ ] 2.2. Spring MVCアーキテクチャ概要
+- [x] 2.2. Spring MVCアーキテクチャ概要
 - [ ] 2.3. はじめてのSpring MVCアプリケーション
 - [ ] 2.4. アプリケーションのレイヤ化
 - [ ] 3. チュートリアル(Todoアプリケーション)
