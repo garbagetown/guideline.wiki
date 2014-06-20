@@ -18,8 +18,8 @@
 - [x] 3.4. Todoアプリケーションの作成
 - [x] 3.5. インフラストラクチャ層の変更
 - [x] 3.6. おわりに
-- [ ] 4. TERASOLUNA Global Frameworkによるアプリケーション開発
-- [ ] 4.1. ドメイン層の実装
+- [x] 4. TERASOLUNA Global Frameworkによるアプリケーション開発
+- [x] 4.1. ドメイン層の実装
 - [ ] 4.2. インフラストラクチャ層の実装
 - [ ] 4.3. アプリケーション層の実装
 - [ ] 5. TERASOLUNA Global Frameworkの機能詳細
