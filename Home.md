@@ -6,9 +6,9 @@
   - [x] 1.5. このドキュメントの読み方
   - [x] 1.6. ガイドラインの観点別マッピング
   - [x] 1.7. 更新履歴
-- [ ] 2. TERASOLUNA Server Framework for Java (5.x)のアーキテクチャ概要
-  - [ ] 2.1. TERASOLUNA Server Framework for Java (5.x)のスタック
-  - [ ] 2.2. Spring MVCアーキテクチャ概要
+- [x] 2. TERASOLUNA Server Framework for Java (5.x)のアーキテクチャ概要
+  - [x] 2.1. TERASOLUNA Server Framework for Java (5.x)のスタック
+  - [x] 2.2. Spring MVCアーキテクチャ概要
   - [ ] 2.3. はじめてのSpring MVCアプリケーション
   - [ ] 2.4. アプリケーションのレイヤ化
 - [ ] 3. チュートリアル(Todoアプリケーション)
