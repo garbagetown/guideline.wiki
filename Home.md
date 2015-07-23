@@ -23,7 +23,7 @@
   - [x] 3.7. Appendix
 - [x] 4. TERASOLUNA Server Framework for Java (5.x)によるアプリケーション開発
   - [x] 4.1. Webアプリケーション向け開発プロジェクトの作成
-  - [ ] 4.2. ドメイン層の実装
+  - [x] 4.2. ドメイン層の実装
   - [ ] 4.3. インフラストラクチャ層の実装
   - [ ] 4.4. アプリケーション層の実装
 - [ ] 5. TERASOLUNA Server Framework for Java (5.x)の機能詳細
