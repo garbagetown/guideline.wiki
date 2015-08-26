@@ -50,7 +50,7 @@
   - [ ] 5.21. ユーティリティ
 - [ ] 6. TERASOLUNA Server Framework for Java (5.x)によるセキュリティ対策
   - [x] 6.1. Spring Security概要
-  - [ ] 6.2. Spring Securityチュートリアル
+  - [x] 6.2. Spring Securityチュートリアル
   - [ ] 6.3. 認証
   - [ ] 6.4. パスワードハッシュ化
   - [ ] 6.5. 認可
