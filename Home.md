@@ -49,7 +49,7 @@
   - [ ] 5.20. システム時刻
   - [ ] 5.21. ユーティリティ
 - [ ] 6. TERASOLUNA Server Framework for Java (5.x)によるセキュリティ対策
-  - [ ] 6.1. Spring Security概要
+  - [x] 6.1. Spring Security概要
   - [ ] 6.2. Spring Securityチュートリアル
   - [ ] 6.3. 認証
   - [ ] 6.4. パスワードハッシュ化
