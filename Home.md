@@ -52,6 +52,7 @@
   - [x] 6.1. Spring Security概要
   - [x] 6.2. Spring Securityチュートリアル
   - [ ] 6.3. 認証
+    - `name属性には、Spring Securityのデフォルト値である「j_username」を指定すること` spring securityを使用していることが露見してしまうのでは？
   - [ ] 6.4. パスワードハッシュ化
   - [ ] 6.5. 認可
   - [ ] 6.6. XSS対策
